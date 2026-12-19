@@ -3,7 +3,7 @@
 Summary:	VDR plugin: Remote control by WAP
 Name:		vdr-plugin-%plugin
 Version:	0.9
-Release:	8
+Release:	9
 Group:		Video
 License:	GPL
 URL:		https://www.heiligenmann.de/vdr/vdr/plugins/wapd.html
@@ -21,9 +21,9 @@ daemon" or "wapd".
 
 %prep
 %setup -q -n %plugin-%{version}
-%patch0 -p1
-%patch1 -p1
-%patch2 -p1
+%patch 0 -p1
+%patch 1 -p1
+%patch 2 -p1
 %vdr_plugin_prep
 
 %vdr_plugin_params_begin %plugin
